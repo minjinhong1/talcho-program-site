@@ -1,0 +1,15 @@
+# 환경 변수·기밀 정보
+.env
+.env.*
+
+# 의존 패키지·로그
+node_modules/
+*.log
+
+# OS 고유 파일
+.DS_Store
+Thumbs.db
+
+# 에디터 설정
+.vscode/
+.idea/
